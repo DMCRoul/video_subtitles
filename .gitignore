@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+
+# Generated media
+audio.wav
+*.srt
+video_with_subs.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
